@@ -1,1 +1,2 @@
-Welcome to the Dindy wiki!
+Developers:
+- See the page Building Dindy on how to build the code.
