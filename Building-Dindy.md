@@ -1,1 +1,0 @@
-To build Dindy you need to download Locale's platform from [Locale developer page](http://www.twofortyfouram.com/developer.html) and have the project open as MarketActivity in your Eclipse IDE. Dindy depends on this project to build properly.
